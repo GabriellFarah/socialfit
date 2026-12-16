@@ -1,0 +1,89 @@
+.schedule-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.schedule-table-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.schedule-table th {
+  background: rgba(0, 255, 135, 0.08);
+  padding: 18px 28px;
+  text-align: left;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+}
+
+.schedule-table td {
+  padding: 20px 28px;
+  font-size: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.horario-value {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.schedule-table tr:hover td {
+  background: var(--bg-card-hover);
+}
+
+.diferenciais-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 36px 32px;
+}
+
+.diferenciais-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.diferenciais-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.diferencial-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.diferencial-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: var(--accent-glow);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .schedule-wrapper {
+    grid-template-columns: 1fr;
+  }
+}

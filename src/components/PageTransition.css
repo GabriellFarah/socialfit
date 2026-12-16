@@ -1,0 +1,44 @@
+.page-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  pointer-events: none;
+}
+
+.pt-panel {
+  width: 50%;
+  height: 100%;
+  background: var(--bg-primary);
+  transition: transform 0.7s cubic-bezier(0.76, 0, 0.24, 1);
+}
+
+.page-transition.enter .pt-left {
+  transform: translateX(0);
+}
+
+.page-transition.enter .pt-right {
+  transform: translateX(0);
+}
+
+.page-transition.reveal .pt-left {
+  transform: translateX(-100%);
+}
+
+.page-transition.reveal .pt-right {
+  transform: translateX(100%);
+}
+
+.page-content {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.page-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.page-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
